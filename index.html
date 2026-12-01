@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b5d4b" />
+  <title>Laluprasad &amp; Sumitra (Sumi) | ଶୁଭ ବିବାହ ନିମନ୍ତ୍ରଣ</title>
+  <meta name="description" content="Wedding invitation of Laluprasad Prusty &amp; Sumitra (Sumi) Sahu — 02 December 2026 at Swarna Mandap, Sakhigopal, Puri." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Noto+Sans+Oriya:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Reusable SVG Symbols: Ganesh Ji Medallion, 8-Point Star, Lantern Pin -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f2da97" />
+        <stop offset="45%" stop-color="#c99a3b" />
+        <stop offset="100%" stop-color="#8b6318" />
+      </linearGradient>
+      <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#e5c473" />
+        <stop offset="100%" stop-color="#b8892f" />
+      </linearGradient>
+
+      <!-- Eight-Point Mughal Star -->
+      <g id="eight-point-star">
+        <rect x="18" y="18" width="64" height="64" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" />
+        <rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)" fill="none" stroke="url(#goldGrad)" stroke-width="1.8" />
+        <circle cx="50" cy="50" r="31" fill="rgba(250,247,240,0.65)" stroke="url(#goldGrad)" stroke-width="1.1" />
+      </g>
+
+      <!-- Stylized Sacred Ganesh Ji Line Motif -->
+      <g id="ganesh-motif">
+        <!-- Crown / Mukut -->
+        <path d="M44 26 L50 18 L56 26 Z" fill="url(#goldGrad)" />
+        <path d="M40 30 Q50 23 60 30" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+        <!-- Tilak -->
+        <path d="M50 31 L50 35" stroke="#0b5d4b" stroke-width="1.6" stroke-linecap="round" />
+        <!-- Ears -->
+        <path d="M40 33 Q29 33 31 45 Q33 50 39 46" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+        <path d="M60 33 Q71 33 69 45 Q67 50 61 46" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+        <!-- Head & Curved Trunk -->
+        <path d="M41 34 Q50 29 59 34 Q61 44 54 48 Q51 54 55 60 Q58 64 52 66 Q47 66 47 61" fill="none" stroke="url(#goldGrad)" stroke-width="2.3" stroke-linecap="round" />
+        <!-- Eyes -->
+        <circle cx="45" cy="39" r="1.2" fill="#8b6318" />
+        <circle cx="55" cy="39" r="1.2" fill="#8b6318" />
+        <!-- Lotus Seat -->
+        <path d="M36 70 Q50 65 64 70 Q50 76 36 70 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" />
+        <path d="M42 74 Q50 78 58 74" fill="none" stroke="url(#goldGrad)" stroke-width="1.4" stroke-linecap="round" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Audio Element (Song.mp3) -->
+  <audio id="bg-music" src="Song.mp3" loop preload="auto" playsinline></audio>
+
+  <!-- Floating Music Control -->
+  <button
+    id="music-toggle"
+    class="music-btn is-hidden"
+    type="button"
+    aria-label="Toggle wedding music / ସଙ୍ଗୀତ ଚାଲୁ କିମ୍ବା ବନ୍ଦ କରନ୍ତୁ"
+    aria-pressed="false"
+  >
+    <span class="music-bars" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </span>
+    <span class="music-label">
+      <span class="en">Music</span>
+      <span class="or">ସଙ୍ଗୀତ</span>
+    </span>
+  </button>
+
+  <!-- Global Petal & Gold Dust Particle Layer -->
+  <div id="petal-stage" class="petal-stage" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       STAGE 1: OPENING — 3D EMERALD LACQUER BOX & LOADER
+       ========================================================= -->
+  <section id="opening-stage" class="opening-stage" aria-label="Wedding Invitation Box">
+    <div class="marble-bg-layer" id="opening-marble"></div>
+
+    <!-- Parallax Blurred Floral Depth Layers (behind & in front of box) -->
+    <div class="opening-floral opening-floral-back-tl" data-parallax="-14">
+      <img class="asset-img" data-asset="blurredBgRose" alt="" />
+    </div>
+    <div class="opening-floral opening-floral-back-br" data-parallax="16">
+      <img class="asset-img" data-asset="blurredBgRose" alt="" />
+    </div>
+    <div class="opening-floral opening-floral-front-tr" data-parallax="24">
+      <img class="asset-img" data-asset="blurredFgRose" alt="" />
+    </div>
+    <div class="opening-floral opening-floral-front-bl" data-parallax="-22">
+      <img class="asset-img" data-asset="blurredFgRose" alt="" />
+    </div>
+
+    <div class="opening-center">
+      <!-- Self-drawing Gold Star Loader -->
+      <div id="loader-wrap" class="loader-wrap" role="status" aria-live="polite">
+        <svg class="star-loader" viewBox="0 0 120 120" width="84" height="84" aria-hidden="true">
+          <rect class="star-stroke" x="24" y="24" width="72" height="72" />
+          <rect class="star-stroke star-stroke-2" x="24" y="24" width="72" height="72" transform="rotate(45 60 60)" />
+          <circle class="star-circle" cx="60" cy="60" r="14" />
+        </svg>
+        <p class="loader-text">
+          <span class="en">Preparing your invitation...</span>
+          <span class="or">ଆପଣଙ୍କ ନିମନ୍ତ୍ରଣ ପ୍ରସ୍ତୁତ ହେଉଛି...</span>
+        </p>
+      </div>
+
+      <!-- 3D Emerald Lacquer Box -->
+      <div id="box-scene" class="box-scene is-ready-hidden">
+        <p class="opening-bismillah">
+          <span class="en">Shubh Vivah</span>
+          <span class="dot">•</span>
+          <span class="or">ଶୁଭ ବିବାହ</span>
+        </p>
+
+        <button
+          id="lacquer-box-btn"
+          class="lacquer-box-btn"
+          type="button"
+          aria-label="Tap the box to open the wedding invitation / ନିମନ୍ତ୍ରଣ ଖୋଲିବା ପାଇଁ ବାକ୍ସକୁ ସ୍ପର୍ଶ କରନ୍ତୁ"
+        >
+          <div class="box-3d" id="box-3d">
+            <!-- Warm Light Rays pouring out when opened -->
+            <div class="box-light-rays" aria-hidden="true"></div>
+
+            <!-- Box Base (Emerald Lacquer + Inner Golden Glow) -->
+            <div class="box-interior">
+              <div class="box-interior-glow"></div>
+              <div class="box-inner-card">
+                <span class="en">L &amp; S</span>
+                <span class="or">ଲାଲୁ ଓ ସୁମି</span>
+              </div>
+            </div>
+            <div class="box-side box-side-front"></div>
+            <div class="box-side box-side-back"></div>
+            <div class="box-side box-side-left"></div>
+            <div class="box-side box-side-right"></div>
+            <div class="box-rim"></div>
+
+            <!-- Hinged 3D Carved Ivory Jaali Lid with Gold Ganesh Ji Emblem -->
+            <div class="box-lid" id="box-lid">
+              <div class="lid-top">
+                <div class="lid-gold-border"></div>
+                <!-- Carved Ivory Jaali Lattice Pattern -->
+                <svg class="jaali-svg" viewBox="0 0 220 220" aria-hidden="true">
+                  <defs>
+                    <pattern id="jaaliGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+                      <path d="M14 0 L28 14 L14 28 L0 14 Z" fill="none" stroke="#c8a862" stroke-width="1.2" opacity="0.72" />
+                      <circle cx="14" cy="14" r="4.5" fill="rgba(11,93,75,0.22)" stroke="#b8892f" stroke-width="0.9" />
+                      <circle cx="0" cy="0" r="2.2" fill="#d8b363" opacity="0.6" />
+                      <circle cx="28" cy="0" r="2.2" fill="#d8b363" opacity="0.6" />
+                      <circle cx="0" cy="28" r="2.2" fill="#d8b363" opacity="0.6" />
+                      <circle cx="28" cy="28" r="2.2" fill="#d8b363" opacity="0.6" />
+                    </pattern>
+                  </defs>
+                  <rect x="8" y="8" width="204" height="204" rx="14" fill="url(#jaaliGrid)" />
+                  <rect x="14" y="14" width="192" height="192" rx="10" fill="none" stroke="url(#goldGrad)" stroke-width="2" />
+                </svg>
+
+                <!-- Center Gold Ganesh Ji Medallion on Lid -->
+                <div class="lid-emblem">
+                  <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+                    <use href="#eight-point-star" />
+                    <use href="#ganesh-motif" />
+                  </svg>
+                </div>
+              </div>
+              <div class="lid-front-edge"></div>
+            </div>
+          </div>
+        </button>
+
+        <div class="tap-prompt" id="tap-prompt">
+          <span class="en">Tap the box to open</span>
+          <span class="or">ଖୋଲିବା ପାଇଁ ବାକ୍ସକୁ ସ୍ପର୍ଶ କରନ୍ତୁ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN CONTINUOUS INVITATION PAGE
+       ========================================================= -->
+  <main id="invite-main" class="invite-main is-locked" aria-hidden="true">
+    <!-- Continuous White Marble Canvas -->
+    <div class="page-marble-bg" id="page-marble-bg" aria-hidden="true"></div>
+
+    <!-- Fixed Hanging Brass Lanterns at Top (swing on scroll) -->
+    <div class="fixed-lanterns" aria-hidden="true">
+      <div class="lantern-hang lantern-left" id="lantern-left">
+        <img class="asset-img" data-asset="brassLantern" alt="" />
+      </div>
+      <div class="lantern-hang lantern-right" id="lantern-right">
+        <img class="asset-img" data-asset="brassLantern" alt="" />
+      </div>
+    </div>
+
+    <!-- Fixed Corner & Edge Jasmine Sprays + White Roses (bloom, sway & parallax on scroll) -->
+    <div class="fixed-botanicals" aria-hidden="true">
+      <div class="corner-flower corner-tl" data-scroll-parallax="0.12">
+        <img class="asset-img flower-sway" data-asset="cornerRose" alt="" />
+      </div>
+      <div class="corner-flower corner-tr" data-scroll-parallax="-0.10">
+        <img class="asset-img flower-sway-alt" data-asset="cornerRose" alt="" />
+      </div>
+      <div class="corner-flower corner-bl" data-scroll-parallax="-0.14">
+        <img class="asset-img flower-sway-alt" data-asset="cornerRose" alt="" />
+      </div>
+      <div class="corner-flower corner-br" data-scroll-parallax="0.14">
+        <img class="asset-img flower-sway" data-asset="cornerRose" alt="" />
+      </div>
+      <div class="edge-flower edge-left" data-scroll-parallax="0.18">
+        <img class="asset-img flower-sway" data-asset="edgeCluster" alt="" />
+      </div>
+      <div class="edge-flower edge-right" data-scroll-parallax="-0.18">
+        <img class="asset-img flower-sway-alt" data-asset="edgeCluster" alt="" />
+      </div>
+    </div>
+
+    <!-- =======================================================
+         STAGE 2: FIRST PAGE (HERO — Exactly 100dvh, centered)
+         ======================================================= -->
+    <header id="hero-section" class="hero-section observe-anim">
+      <div class="hero-arch-frame">
+        <!-- Soft Blurred Slowly Zooming Photo 1 inside Thin Gold Mughal Arch -->
+        <div class="hero-photo-clip" aria-hidden="true">
+          <img id="hero-bg-photo" class="hero-bg-photo" src="1.webp" alt="" />
+          <div class="hero-ivory-veil"></div>
+        </div>
+        <svg class="hero-arch-border" viewBox="0 0 360 620" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            d="M12 608 L12 170 Q12 108 62 72 Q125 36 180 12 Q235 36 298 72 Q348 108 348 170 L348 608 Z"
+            fill="none"
+            stroke="url(#goldGrad)"
+            stroke-width="2"
+          />
+          <path
+            d="M20 600 L20 174 Q20 118 68 83 Q128 48 180 24 Q232 48 292 83 Q340 118 340 174 L340 600 Z"
+            fill="none"
+            stroke="rgba(184,137,47,0.45)"
+            stroke-width="1"
+          />
+        </svg>
+
+        <div class="hero-content">
+          <!-- Gold Ganesh Ji Medallion inside Eight-Point Star -->
+          <div class="hero-medallion reveal-item">
+            <svg viewBox="0 0 100 100" width="66" height="66" aria-label="Shree Ganesh Ji">
+              <use href="#eight-point-star" />
+              <use href="#ganesh-motif" />
+            </svg>
+          </div>
+
+          <p class="hero-prelude reveal-item">
+            <span class="en">Together with their families</span>
+            <span class="or">ପରିବାରବର୍ଗଙ୍କ ସହିତ ମିଳିତ ଭାବରେ</span>
+          </p>
+
+          <!-- Groom Block -->
+          <div class="person-block">
+            <h1
+              class="couple-name en-name type-target"
+              data-text="Laluprasad Prusty"
+              aria-label="Laluprasad Prusty"
+            ></h1>
+            <p class="couple-name-or or-name reveal-item" id="groom-or">ଲାଲୁପ୍ରସାଦ ପୃଷ୍ଟି</p>
+            <p class="parent-line reveal-item">
+              <span class="en">Son of Shri Laxmidhar Prusty, Sarangajodi, Sakhigopal</span>
+              <span class="or">ଶ୍ରୀଯୁକ୍ତ ଲକ୍ଷ୍ମୀଧର ପୃଷ୍ଟିଙ୍କ ସୁପୁତ୍ର, ସାରଙ୍ଗଜୋଡ଼ି, ସାକ୍ଷୀଗୋପାଳ</span>
+            </p>
+          </div>
+
+          <div class="hero-amp reveal-item" aria-hidden="true">
+            <span class="en">&amp;</span>
+            <span class="or">ଓ</span>
+          </div>
+
+          <!-- Bride Block -->
+          <div class="person-block">
+            <h2
+              class="couple-name en-name type-target"
+              data-text="Sumitra (Sumi) Sahu"
+              aria-label="Sumitra (Sumi) Sahu"
+            ></h2>
+            <p class="couple-name-or or-name reveal-item" id="bride-or">ସୁମିତ୍ରା (ସୁମି) ସାହୁ</p>
+            <p class="parent-line reveal-item">
+              <span class="en">Daughter of Shri Dwijaraj Sahu &amp; Smt. Harashamani Sahu</span>
+              <span class="or">ଶ୍ରୀଯୁକ୍ତ ଦ୍ଵିଜରାଜ ସାହୁ ଓ ଶ୍ରୀମତୀ ହରଷମଣି ସାହୁଙ୍କ ସୁକନ୍ୟା</span>
+            </p>
+          </div>
+
+          <p class="hero-invite-line reveal-item">
+            <span class="en">Cordially invite you to grace their auspicious wedding</span>
+            <span class="or">ତାଙ୍କ ଶୁଭ ବିବାହ ଉତ୍ସବରେ ଆପଣଙ୍କ ସାଦର ଉପସ୍ଥିତି ଓ ଆଶୀର୍ବାଦ କାମନା କରୁଛୁ</span>
+          </p>
+
+          <!-- Animated Scroll-Down Arrow -->
+          <a href="#save-date-section" class="scroll-cue" aria-label="Scroll down / ତଳକୁ ସ୍କ୍ରଲ୍ କରନ୍ତୁ">
+            <span class="scroll-cue-label">
+              <span class="en">Scroll</span>
+              <span class="or">ତଳକୁ ଦେଖନ୍ତୁ</span>
+            </span>
+            <svg class="scroll-arrow-svg" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
+              <path d="M6 10 L14 18 L22 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M8 5 L14 11 L20 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =======================================================
+         STAGE 3: SAVE THE DATE — PULL TO REVEAL SCROLL
+         ======================================================= -->
+    <section id="save-date-section" class="section save-date-section observe-anim">
+      <div class="section-heading reveal-on-scroll">
+        <span class="eyebrow">
+          <span class="en">Save the Date</span>
+          <span class="dot">•</span>
+          <span class="or">ଶୁଭ ଦିନଟି ସାଇତି ରଖନ୍ତୁ</span>
+        </span>
+        <h2 class="title-en">The Sacred Union</h2>
+        <p class="title-or">ଶୁଭ ବିବାହ ତିଥି</p>
+      </div>
+
+      <!-- Pull-to-Reveal Scroll Mechanism -->
+      <div class="scroll-stage" id="scroll-stage">
+        <!-- Sculpted Gold Rod -->
+        <div class="scroll-rod" aria-hidden="true">
+          <span class="rod-finial rod-finial-left"></span>
+          <span class="rod-bar"></span>
+          <span class="rod-finial rod-finial-right"></span>
+        </div>
+
+        <!-- Unrolling Ivory Scroll Sheet -->
+        <div class="parchment-window" id="parchment-window">
+          <div class="parchment-sheet" id="parchment-sheet">
+            <!-- Gold Arabesque Border & Jasmine Corners -->
+            <div class="parchment-border">
+              <img class="asset-img corner-jasmine-tl" data-asset="edgeCluster" alt="" aria-hidden="true" />
+              <img class="asset-img corner-jasmine-tr" data-asset="edgeCluster" alt="" aria-hidden="true" />
+              <img class="asset-img corner-jasmine-bl" data-asset="edgeCluster" alt="" aria-hidden="true" />
+              <img class="asset-img corner-jasmine-br" data-asset="edgeCluster" alt="" aria-hidden="true" />
+
+              <div class="parchment-ganesh">
+                <svg viewBox="0 0 100 100" width="52" height="52" aria-hidden="true">
+                  <use href="#ganesh-motif" />
+                </svg>
+              </div>
+
+              <p class="parchment-kicker">
+                <span class="en">Shubha Vivaha Lagna</span>
+                <span class="or">ଶୁଭ ବିବାହ ଲଗ୍ନ</span>
+              </p>
+
+              <p class="parchment-date-en">Wednesday, 02 December 2026</p>
+              <p class="parchment-date-or">ତା ୦୨.୧୨.୨୦୨୬ ରିଖ, ବୁଧବାର</p>
+
+              <div class="gold-divider" aria-hidden="true">
+                <span></span><i>✦</i><span></span>
+              </div>
+
+              <p class="parchment-time">
+                <span class="en">Bibaha / Pheras at 7:30 PM</span>
+                <span class="or">ବିବାହ ଓ ପାଣିଗ୍ରହଣ: ରାତ୍ର ୭:୩୦ ଘଟିକା</span>
+              </p>
+              <p class="parchment-venue">
+                <span class="en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</span>
+                <span class="or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rolled Bottom Cylinder + Hanging Emerald Tassel -->
+        <div class="scroll-roller" id="scroll-roller">
+          <div class="roller-cylinder"></div>
+          <button
+            id="tassel-handle"
+            class="tassel-handle"
+            type="button"
+            aria-label="Pull down or tap tassel to unroll Save the Date scroll / ତାରିଖ ଦେଖିବା ପାଇଁ ଟସଲ୍‌କୁ ଟାଣନ୍ତୁ କିମ୍ବା ସ୍ପର୍ଶ କରନ୍ତୁ"
+          >
+            <span class="tassel-cord"></span>
+            <span class="tassel-gold-cap"></span>
+            <span class="tassel-emerald-skirt"></span>
+          </button>
+
+          <!-- Animated Finger Hint -->
+          <div class="finger-hint" id="finger-hint" aria-hidden="true">
+            <span class="finger-icon">👇</span>
+            <span class="finger-text">
+              <span class="en">Pull or tap</span>
+              <span class="or">ଟାଣନ୍ତୁ / ସ୍ପର୍ଶ କରନ୍ତୁ</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- One-line Live Countdown -->
+      <div class="countdown-bar reveal-on-scroll" id="countdown-bar" aria-live="polite">
+        <div class="cd-unit">
+          <strong id="cd-days">00</strong>
+          <span>Days · ଦିନ</span>
+        </div>
+        <span class="cd-sep">·</span>
+        <div class="cd-unit">
+          <strong id="cd-hrs">00</strong>
+          <span>Hrs · ଘଣ୍ଟା</span>
+        </div>
+        <span class="cd-sep">·</span>
+        <div class="cd-unit">
+          <strong id="cd-min">00</strong>
+          <span>Min · ମିନିଟ୍</span>
+        </div>
+        <span class="cd-sep">·</span>
+        <div class="cd-unit">
+          <strong id="cd-sec">00</strong>
+          <span>Sec · ସେକେଣ୍ଡ</span>
+        </div>
+      </div>
+      <p class="countdown-status is-hidden" id="countdown-status">
+        <span class="en">The auspicious celebration is here!</span>
+        <span class="or">ଶୁଭ ବିବାହ ଉତ୍ସବ ଆରମ୍ଭ ହୋଇଛି!</span>
+      </p>
+
+      <div class="calendar-action reveal-on-scroll">
+        <button id="add-calendar-btn" class="btn-emerald" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span>
+            <span class="en">Add to Calendar</span>
+            <span class="or">କ୍ୟାଲେଣ୍ଡରରେ ଯୋଡ଼ନ୍ତୁ</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         STAGE 4: WEDDING FESTIVITIES (3D Arch Card Carousel)
+         ======================================================= -->
+    <section id="festivities-section" class="section festivities-section observe-anim">
+      <div class="section-heading reveal-on-scroll">
+        <span class="eyebrow">
+          <span class="en">Wedding Festivities</span>
+          <span class="dot">•</span>
+          <span class="or">ଶୁଭ ବିବାହ କାର୍ଯ୍ୟକ୍ରମ</span>
+        </span>
+        <h2 class="title-en">Sacred Ceremonies</h2>
+        <p class="title-or">ମାଙ୍ଗଳିକ ଉତ୍ସବ ସମୂହ</p>
+      </div>
+
+      <div class="carousel-3d-shell" id="festivities-carousel" data-carousel="festivities">
+        <div class="carousel-3d-track" id="festivities-track">
+          <!-- Card 1: Mangalkrutya -->
+          <article class="arch-card is-center" data-index="0">
+            <div class="arch-card-inner">
+              <div class="arch-illustration">
+                <img class="asset-img" data-asset="sceneMangal" alt="Mughal garden illustration with marigolds for Mangalkrutya" />
+                <div class="arch-scene-tint"></div>
+              </div>
+              <div class="arch-card-body">
+                <div class="fn-icon fn-icon-marigold" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="32" height="32">
+                    <circle cx="20" cy="20" r="10" fill="#f3a528" />
+                    <circle cx="20" cy="20" r="6" fill="#ffd257" />
+                    <circle cx="20" cy="20" r="2.4" fill="#b8892f" />
+                  </svg>
+                </div>
+                <h3 class="fn-title-en">Mangalkrutya</h3>
+                <p class="fn-title-or">ମଙ୍ଗଳକୃତ୍ୟ</p>
+                <div class="fn-meta">
+                  <p class="fn-date">
+                    <span class="en">Tuesday, 01 December 2026</span>
+                    <span class="or">ତା ୦୧.୧୨.୨୦୨୬ ରିଖ, ମଙ୍ଗଳବାର</span>
+                  </p>
+                  <p class="fn-time">
+                    <span class="en">Auspicious Ceremonial Hours</span>
+                    <span class="or">ଶୁଭ ମାଙ୍ଗଳିକ ସମୟ</span>
+                  </p>
+                  <p class="fn-place">
+                    <span class="en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</span>
+                    <span class="or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Bibaha & Panigrahana -->
+          <article class="arch-card" data-index="1">
+            <div class="arch-card-inner">
+              <div class="arch-illustration">
+                <img class="asset-img" data-asset="sceneBibaha" alt="Mughal garden mandap and sacred fire illustration for Bibaha and Panigrahana" />
+                <div class="arch-scene-tint"></div>
+              </div>
+              <div class="arch-card-body">
+                <div class="fn-icon fn-icon-flame" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="32" height="32">
+                    <path d="M20 7 Q28 17 26 25 A6 6 0 1 1 14 25 Q12 17 20 7 Z" fill="#f39a2b" />
+                    <path d="M20 14 Q24 20 23 25 A3 3 0 1 1 17 25 Q16 20 20 14 Z" fill="#ffe083" />
+                    <path d="M12 31 L28 31" stroke="#b8892f" stroke-width="2.4" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3 class="fn-title-en">Bibaha &amp; Panigrahana</h3>
+                <p class="fn-title-or">ବିବାହ ଓ ପାଣିଗ୍ରହଣ</p>
+                <div class="fn-meta">
+                  <p class="fn-date">
+                    <span class="en">Wednesday, 02 December 2026</span>
+                    <span class="or">ତା ୦୨.୧୨.୨୦୨୬ ରିଖ, ବୁଧବାର</span>
+                  </p>
+                  <p class="fn-time">
+                    <span class="en">7:30 PM</span>
+                    <span class="or">ରାତ୍ର ୭:୩୦ ଘଟିକା</span>
+                  </p>
+                  <p class="fn-place">
+                    <span class="en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</span>
+                    <span class="or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Pritibhojana / Reception -->
+          <article class="arch-card" data-index="2">
+            <div class="arch-card-inner">
+              <div class="arch-illustration">
+                <img class="asset-img" data-asset="sceneReception" alt="Mughal banquet pavilion and lanterns illustration for Pritibhojana" />
+                <div class="arch-scene-tint"></div>
+              </div>
+              <div class="arch-card-body">
+                <div class="fn-icon fn-icon-lantern" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="32" height="32">
+                    <path d="M20 4 L20 9" stroke="#b8892f" stroke-width="1.8" />
+                    <path d="M14 13 Q20 8 26 13 L25 27 Q20 31 15 27 Z" fill="#f7cf70" stroke="#b8892f" stroke-width="1.6" />
+                    <circle cx="20" cy="20" r="3.5" fill="#fff8dc" />
+                  </svg>
+                </div>
+                <h3 class="fn-title-en">Pritibhojana / Reception</h3>
+                <p class="fn-title-or">ପ୍ରୀତିଭୋଜନ</p>
+                <div class="fn-meta">
+                  <p class="fn-date">
+                    <span class="en">Wednesday, 02 December 2026</span>
+                    <span class="or">ତା ୦୨.୧୨.୨୦୨୬ ରିଖ, ବୁଧବାର</span>
+                  </p>
+                  <p class="fn-time">
+                    <span class="en">7:00 PM</span>
+                    <span class="or">ରାତ୍ର ୭ ଘଟିକା</span>
+                  </p>
+                  <p class="fn-place">
+                    <span class="en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</span>
+                    <span class="or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="c-nav-btn c-prev" type="button" aria-label="Previous ceremony / ପୂର୍ବ କାର୍ଯ୍ୟକ୍ରମ">‹</button>
+          <div class="c-dots" id="festivities-dots"></div>
+          <button class="c-nav-btn c-next" type="button" aria-label="Next ceremony / ପରବର୍ତ୍ତୀ କାର୍ଯ୍ୟକ୍ରମ">›</button>
+        </div>
+        <p class="swipe-hint">
+          <span class="en">Swipe left or right</span>
+          <span class="dot">·</span>
+          <span class="or">ଡାହାଣ କିମ୍ବା ବାମକୁ ସ୍ୱାଇପ୍ କରନ୍ତୁ</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         STAGE 5: OUR STORY (Swipeable 3D Mughal Arch Photo Carousel)
+         ======================================================= -->
+    <section id="story-section" class="section story-section observe-anim">
+      <div class="section-heading reveal-on-scroll">
+        <span class="eyebrow">
+          <span class="en">Our Story</span>
+          <span class="dot">•</span>
+          <span class="or">ଆମ ପ୍ରେମର କାହାଣୀ</span>
+        </span>
+        <h2 class="title-en">Moments Forever</h2>
+        <p class="title-or">ସ୍ମରଣୀୟ ମୁହୂର୍ତ୍ତ</p>
+      </div>
+
+      <div class="carousel-3d-shell story-carousel" id="story-carousel" data-carousel="story">
+        <div class="carousel-3d-track" id="story-track">
+          <article class="story-arch-card is-center" data-index="0">
+            <div class="story-arch-frame">
+              <img src="1.webp" alt="Laluprasad and Sumi beneath heritage sandstone arches" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Where two hearts met under timeless arches</span>
+              <span class="or">ପ୍ରାଚୀନ ତୋରଣ ତଳେ ଦୁଇ ହୃଦୟର ମିଳନ</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="1">
+            <div class="story-arch-frame">
+              <img src="2.webp" alt="Couple walking hand in hand smiling" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Walking hand in hand into forever</span>
+              <span class="or">ହାତ ଧରି ଚିରଦିନର ପଥରେ ଯାତ୍ରା</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="2">
+            <div class="story-arch-frame">
+              <img src="3.webp" alt="Seaside portrait by the ocean waves" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">By the ocean breeze, a silent promise</span>
+              <span class="or">ସାଗର ପବନରେ ନୀରବ ପ୍ରତିଶ୍ରୁତି</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="3">
+            <div class="story-arch-frame">
+              <img src="4.webp" alt="Classic monochrome portrait in silk attire" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">A classic bond framed in grace</span>
+              <span class="or">ସୌନ୍ଦର୍ଯ୍ୟ ଓ ଶାଳୀନତାର ଅତୁଟ ବନ୍ଧନ</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="4">
+            <div class="story-arch-frame">
+              <img src="5.webp" alt="Couple holding hands facing the sea" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Side by side, looking toward one horizon</span>
+              <span class="or">ଏକ ଦିଗନ୍ତ ଆଡ଼କୁ ପାଦରେ ପାଦ ମିଶାଇ</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="5">
+            <div class="story-arch-frame">
+              <img src="6.webp" alt="Couple in traditional pink and teal silk attire" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Draped in tradition, glowing with joy</span>
+              <span class="or">ପରମ୍ପରାର ରଙ୍ଗରେ ଆନନ୍ଦର ଆଭା</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="6">
+            <div class="story-arch-frame">
+              <img src="7.webp" alt="Golden hour hilltop embrace" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Golden sunset hues around our love</span>
+              <span class="or">ସୁନେଲି ସନ୍ଧ୍ୟାରେ ଆମ ସ୍ନେହର ସ୍ପର୍ଶ</span>
+            </figcaption>
+          </article>
+
+          <article class="story-arch-card" data-index="7">
+            <div class="story-arch-frame">
+              <img src="8.webp" alt="Watercolor portrait of Laluprasad and Sumi" loading="eager" />
+            </div>
+            <figcaption class="story-caption">
+              <span class="en">Painted in dreams, blessed for a lifetime</span>
+              <span class="or">ସ୍ୱପ୍ନର ରଙ୍ଗରେ ଆଙ୍କି ହୋଇଥିବା ଜୀବନ</span>
+            </figcaption>
+          </article>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="c-nav-btn c-prev" type="button" aria-label="Previous photo / ପୂର୍ବ ଫଟୋ">‹</button>
+          <div class="c-dots" id="story-dots"></div>
+          <button class="c-nav-btn c-next" type="button" aria-label="Next photo / ପରବର୍ତ୍ତୀ ଫଟୋ">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         STAGE 6: GRAND RECEPTION (Deep Emerald Card)
+         ======================================================= -->
+    <section id="reception-section" class="section reception-section observe-anim">
+      <div class="emerald-reception-card reveal-on-scroll">
+        <!-- Sparkles (paused when off-screen) -->
+        <div class="reception-sparkles" aria-hidden="true">
+          <span class="sparkle sp-1">✦</span>
+          <span class="sparkle sp-2">✦</span>
+          <span class="sparkle sp-3">✧</span>
+          <span class="sparkle sp-4">✦</span>
+          <span class="sparkle sp-5">✧</span>
+          <span class="sparkle sp-6">✦</span>
+        </div>
+
+        <!-- White Roses Blooming in Two Corners -->
+        <img class="asset-img reception-rose reception-rose-tl" data-asset="cornerRose" alt="" aria-hidden="true" />
+        <img class="asset-img reception-rose reception-rose-br" data-asset="cornerRose" alt="" aria-hidden="true" />
+
+        <div class="reception-inner-border">
+          <p class="reception-eyebrow">
+            <span class="en">Grand Reception</span>
+            <span class="dot">•</span>
+            <span class="or">ଭବ୍ୟ ପ୍ରୀତିଭୋଜନ</span>
+          </p>
+          <h2 class="reception-title-en">Pritibhojana</h2>
+          <p class="reception-title-or">ପ୍ରୀତିଭୋଜନ</p>
+
+          <div class="gold-divider light" aria-hidden="true">
+            <span></span><i>✦</i><span></span>
+          </div>
+
+          <p class="reception-date">
+            <span class="en">Wednesday, 02 December 2026</span>
+            <span class="or">ତା ୦୨.୧୨.୨୦୨୬ ରିଖ, ବୁଧବାର</span>
+          </p>
+          <p class="reception-time">
+            <span class="en">7:00 PM onwards</span>
+            <span class="or">ରାତ୍ର ୭ ଘଟିକା ଠାରୁ</span>
+          </p>
+          <p class="reception-venue">
+            <span class="en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</span>
+            <span class="or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</span>
+          </p>
+          <p class="reception-note">
+            <span class="en">Join us for an evening of warmth, blessings, and celebratory feast</span>
+            <span class="or">ଆପଣଙ୍କ ସ୍ନେହ, ଆଶୀର୍ବାଦ ଓ ଆନନ୍ଦମୟ ଭୋଜନ ସନ୍ଧ୍ୟାରେ ଯୋଗ ଦେବାକୁ ସବିନୟ ଅନୁରୋଧ</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         STAGE 7: LOCATION (Arabesque Illustrated Map Card)
+         ======================================================= -->
+    <section id="location-section" class="section location-section observe-anim">
+      <div class="section-heading reveal-on-scroll">
+        <span class="eyebrow">
+          <span class="en">Venue &amp; Directions</span>
+          <span class="dot">•</span>
+          <span class="or">ବିବାହ ସ୍ଥଳ ଓ ଦିଗନିର୍ଦ୍ଦେଶ</span>
+        </span>
+        <h2 class="title-en">Swarna Mandap</h2>
+        <p class="title-or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ସାକ୍ଷୀଗୋପାଳ</p>
+      </div>
+
+      <div class="map-card reveal-on-scroll">
+        <a
+          class="map-illustration-link"
+          href="https://maps.app.goo.gl/Y8UPnLcKSnvqPd4q9?g_st=ic"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Swarna Mandap on Google Maps / ଗୁଗୁଲ୍ ମ୍ୟାପ୍‌ରେ ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ ଦେଖନ୍ତୁ"
+        >
+          <svg class="arabesque-map-svg" viewBox="0 0 360 220" aria-hidden="true">
+            <!-- Ornate Outer Arabesque Frame -->
+            <rect x="8" y="8" width="344" height="204" rx="18" fill="#fbf8f0" stroke="#b8892f" stroke-width="1.6" />
+            <rect x="14" y="14" width="332" height="192" rx="14" fill="none" stroke="rgba(11,93,75,0.28)" stroke-width="1" stroke-dasharray="4 4" />
+
+            <!-- Subtle Map Grid & Mughal Compass Rose -->
+            <path d="M24 68 Q120 44 210 74 T336 58" fill="none" stroke="rgba(184,137,47,0.22)" stroke-width="1.2" />
+            <path d="M24 150 Q110 175 205 142 T336 164" fill="none" stroke="rgba(184,137,47,0.22)" stroke-width="1.2" />
+            <g transform="translate(62 56)" opacity="0.5">
+              <circle cx="0" cy="0" r="14" fill="none" stroke="#b8892f" stroke-width="1" />
+              <path d="M0 -18 L3 -3 L18 0 L3 3 L0 18 L-3 3 L-18 0 L-3 -3 Z" fill="rgba(184,137,47,0.35)" />
+            </g>
+
+            <!-- Landmark Labels -->
+            <text x="58" y="176" class="map-label">Sakhigopal · ସାକ୍ଷୀଗୋପାଳ</text>
+            <text x="152" y="128" class="map-label">Block Chhak · ବ୍ଲକ୍ ଛକ</text>
+
+            <!-- Self-Tracing Route to Swarna Mandap -->
+            <path
+              class="map-route-bg"
+              d="M52 158 C88 152, 112 104, 162 106 C210 108, 224 146, 268 122 C284 113, 294 96, 296 84"
+              fill="none"
+              stroke="rgba(11,93,75,0.16)"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <path
+              class="map-route-trace"
+              d="M52 158 C88 152, 112 104, 162 106 C210 108, 224 146, 268 122 C284 113, 294 96, 296 84"
+              fill="none"
+              stroke="#0b5d4b"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-dasharray="420"
+              stroke-dashoffset="420"
+            />
+            <circle cx="52" cy="158" r="5" fill="#d8a7a0" stroke="#0b5d4b" stroke-width="1.8" />
+
+            <!-- Lantern-Shaped Pin at Destination -->
+            <g class="lantern-pin" transform="translate(296 64)">
+              <circle cx="0" cy="12" r="22" fill="rgba(216,179,99,0.22)" class="pin-pulse" />
+              <path d="M0 -14 L0 -6" stroke="#b8892f" stroke-width="1.8" />
+              <path d="M-9 -2 Q0 -9 9 -2 L7 14 Q0 20 -7 14 Z" fill="#0b5d4b" stroke="#d8b363" stroke-width="1.8" />
+              <circle cx="0" cy="6" r="3.2" fill="#ffe799" />
+              <path d="M-3 17 L0 24 L3 17 Z" fill="#b8892f" />
+            </g>
+            <text x="296" y="112" text-anchor="middle" class="map-dest-label">Swarna Mandap</text>
+            <text x="296" y="125" text-anchor="middle" class="map-dest-label-or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ</text>
+          </svg>
+          <span class="map-tap-pill">
+            <span class="en">Tap map to open Google Maps</span>
+            <span class="or">ମ୍ୟାପ୍ ଖୋଲିବା ପାଇଁ ସ୍ପର୍ଶ କରନ୍ତୁ</span>
+          </span>
+        </a>
+
+        <div class="address-details">
+          <p class="addr-en">Swarna Mandap, Block Chhak, Sakhigopal, Puri</p>
+          <p class="addr-or">ସ୍ୱର୍ଣ୍ଣ ମଣ୍ଡପ, ବ୍ଲକ୍ ଛକ, ସାକ୍ଷୀଗୋପାଳ, ପୁରୀ</p>
+          <p class="contact-line">
+            <span class="en">Contact:</span>
+            <span class="or">ଯୋଗାଯୋଗ:</span>
+            <a href="tel:+919437921752">9437921752</a>
+            <span class="dot">·</span>
+            <a href="tel:+918327788246">8327788246</a>
+          </p>
+        </div>
+
+        <div class="location-actions">
+          <a
+            class="btn-emerald"
+            href="https://maps.app.goo.gl/Y8UPnLcKSnvqPd4q9?g_st=ic"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>
+              <span class="en">Get Directions</span>
+              <span class="or">ଦିଗନିର୍ଦ୍ଦେଶ ଦେଖନ୍ତୁ</span>
+            </span>
+          </a>
+
+          <button id="copy-address-btn" class="btn-outline-gold" type="button">
+            <span>
+              <span class="en">Copy Address</span>
+              <span class="or">ଠିକଣା କପି କରନ୍ତୁ</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         STAGE 8: CLOSING
+         ======================================================= -->
+    <footer id="closing-section" class="section closing-section observe-anim">
+      <div class="closing-lanterns" aria-hidden="true">
+        <div class="closing-lantern cl-left">
+          <img class="asset-img" data-asset="brassLantern" alt="" />
+        </div>
+        <div class="closing-lantern cl-right">
+          <img class="asset-img" data-asset="brassLantern" alt="" />
+        </div>
+      </div>
+
+      <div class="closing-card reveal-on-scroll">
+        <div class="closing-ganesh">
+          <svg viewBox="0 0 100 100" width="60" height="60" aria-hidden="true">
+            <use href="#eight-point-star" />
+            <use href="#ganesh-motif" />
+          </svg>
+        </div>
+
+        <p class="closing-heading-en">We can't wait to celebrate with you</p>
+        <p class="closing-heading-or">ଆପଣଙ୍କ ସହ ଏହି ଶୁଭ ଉତ୍ସବ ପାଳନ କରିବାକୁ ଆମେ ଉତ୍ସୁକ ଅଛୁ</p>
+
+        <div class="gold-divider" aria-hidden="true">
+          <span></span><i>✦</i><span></span>
+        </div>
+
+        <p class="closing-family-en">With love, the Sahu &amp; Prusty families</p>
+        <p class="closing-family-or">ଶୁଭେଚ୍ଛା ସହ: କାବୁ, ସାନ୍ଭି, ବନ୍ଧୁ ଓ ପରିବାରବର୍ଗ</p>
+
+        <p class="closing-monogram">
+          <span class="en">Laluprasad &amp; Sumitra (Sumi)</span>
+          <span class="dot">·</span>
+          <span class="or">ଲାଲୁପ୍ରସାଦ ଓ ସୁମିତ୍ରା (ସୁମି)</span>
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="js/assets.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
